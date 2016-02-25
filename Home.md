@@ -8,3 +8,5 @@ Welcome to the - wiki!
 4、http://www.w3cfuns.com/
 
 http://sz.web.zelininfo.com/Home/Propage/index/promote/13741.html?_plat=BAIDU&_src=JJ&kc=Web#6d
+
+前端学习书籍大全：http://www.w3cfuns.com/notes/21292/efb60ad31f5ff3ff163e6a6765dd22a6
