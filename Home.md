@@ -10,3 +10,5 @@ Welcome to the - wiki!
 http://sz.web.zelininfo.com/Home/Propage/index/promote/13741.html?_plat=BAIDU&_src=JJ&kc=Web#6d
 
 前端学习书籍大全：http://www.w3cfuns.com/notes/21292/efb60ad31f5ff3ff163e6a6765dd22a6
+
+java题目有答案：http://wenku.baidu.com/view/8c4edf15866fb84ae45c8d3b.html
