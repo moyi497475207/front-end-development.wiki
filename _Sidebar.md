@@ -1,4 +1,5 @@
 # 前端开发基本技能
+[README](readme)
 ## html
 ## css
 ## js
